@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\ProjectC\u002B\u002B\\BodrovAV_03_05\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64A5A9DE-1B4F-46B0-B2A8-E8EF3547D206}|BodrovAV_03_05\\BodrovAV_03_05.vcxproj|C:\\Users\\User\\ProjectC\u002B\u002B\\BodrovAV_03_05\\BodrovAV_03_05\\BodrovAV_03_05.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{64A5A9DE-1B4F-46B0-B2A8-E8EF3547D206}|BodrovAV_03_05\\BodrovAV_03_05.vcxproj|solutionrelative:BodrovAV_03_05\\BodrovAV_03_05.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 282,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BodrovAV_03_05.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\ProjectC\u002B\u002B\\BodrovAV_03_05\\BodrovAV_03_05\\BodrovAV_03_05.cpp",
+              "RelativeDocumentMoniker": "BodrovAV_03_05\\BodrovAV_03_05.cpp",
+              "ToolTip": "C:\\Users\\User\\ProjectC\u002B\u002B\\BodrovAV_03_05\\BodrovAV_03_05\\BodrovAV_03_05.cpp",
+              "RelativeToolTip": "BodrovAV_03_05\\BodrovAV_03_05.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-26T06:20:13.231Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
